@@ -1,14 +1,14 @@
-* Getting Started
-* API Documentation
-  * Examples
-  * Telephony
-    * getCalls
-    * getTamMessages
-    * downloadTamMessage
-    * markTamMessageAsRead
-    * dialNumber
-  * Contacts & Phonebooks
-    * getPhonebook
-  * DECT Smart Home
-    * getSmartDevices
-    * toggleSwitch
+* [Getting Started](/getting-started.md)
+* [API Documentation](/api/index.md)
+  * [Examples](/api/examples.md)
+  * [Telephony](/api/telephony.md)
+    * [getCalls](/api/telephony.md#getCalls)
+    * [getTamMessages](/api/telephony.md#getTamMessages)
+    * [downloadTamMessage](/api/telephony.md#)
+    * [markTamMessageAsRead](/api/telephony.md#)
+    * [dialNumber](/api/telephony.md#)
+  * [Contacts & Phonebooks](/api/phonebook.md)
+    * [getPhonebook](/api/phonebook.md#getPhonebook)
+  * [DECT Smart Home](/api/dect.md)
+    * [getSmartDevices](/api/dect.md#getSmartDevices)
+    * [toggleSwitch](/api/dect.md#toggleSwitch)
